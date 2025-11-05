@@ -1,0 +1,7 @@
+pygame
+opencv-python
+numpy
+scikit-learn
+tensorflow
+matplotlib
+pandas
